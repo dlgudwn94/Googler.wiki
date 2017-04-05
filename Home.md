@@ -1,1 +1,5 @@
-# gsgs
+#gsgs
+
+*aaa
+*bbb
+*ccc
