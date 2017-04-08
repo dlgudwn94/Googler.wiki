@@ -8,7 +8,8 @@ fileName라든지 servIP와 같이 변수명 첫 글자를 소문자로 적고 �
 # 들여쓰기와 중괄호 위치
 ### 들여쓰기는 Tab(일반적으로 공백 4칸)으로 사용을 하고
 ### 중괄호 위치는 개행 후 사용합니다.
-ex) if(Kimjinyoung==handsome)</br>
+' if(Kimjinyoung==handsome)</br>
     {</br>
         printf("IS 회장님\n");</br>
     }</br>
+'
