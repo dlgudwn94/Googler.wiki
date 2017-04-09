@@ -17,3 +17,33 @@ fileName라든지 servIP와 같이 변수명 첫 글자를 소문자로 적고 �
         printf("IS 회장님\n");
     }
 ````
+
+# 헤더와 코드
+
+사용성을 고려해 헤더에 들어가야 할 것은 다음과 같다.
+1. 클래스 선언
+2. 맴버변수와 함수, 그에 따른 스코프컨트롤
+3. include 되는 헤더
+4. define된 값
+
+이를 헤더의 중복선언을 방지하기 위해 다음과 같은 헤더가드에 포함해 코딩한다.
+
+ex)
+````
+#ifndef __TESTHEADER__
+#define __TESTHEADER__
+
+#include "otherHeader.h"
+#define SIZE (20)
+
+class TestClass {
+private:
+    int variable;
+public:
+    void TestMethod();
+};
+
+#endif // ~__TESTHEADER__
+````
+
+코드파일에는 만든 헤더를 include 하고 선언된 메소드를 구현한다.
