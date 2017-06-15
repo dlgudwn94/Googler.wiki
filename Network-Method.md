@@ -20,7 +20,7 @@ void Network::ConnectTCP()<br/>
  - WSA, socket create, addresss init, bind, Listen<br/>
 int Network::SendToDstTCP(char* buf, int bufLen)<br/>
  - TCP를 사용해 서버에게 buf에 있는 데이터 bufLen만큼 전송<br/>
- - 전송한 데이터 크기 리턴<br/>
+ - 전송한 데이터 크기 리턴<br/><br/>
 void Network::ConnectUDP()<br/>
  - WSA, socket create, addresss init, bind<br/>
 int Network::SendToDstUDP(char* buf, int bufLen)<br/>
