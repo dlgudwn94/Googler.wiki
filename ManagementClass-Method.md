@@ -1,5 +1,13 @@
 ## [Server]
+### private
+void FileRecvStartUDP()<br/>
+ - UDP 파일 받기를 시작함<br/><br/>
+void FileRecvStartTCP()<br/>
+ - TCP 파일 받기를 시작함<br/><br/>
 
+### public
+void FileRecvStart()<br/>
+ - 스레드 두개가 각각 TCP, UDP 프로토콜로 파일 받기를 시작함<br/>
 
 
 ## [Client]
