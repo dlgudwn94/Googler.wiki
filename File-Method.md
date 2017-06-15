@@ -16,7 +16,9 @@ int FileClose()<br/>
 int FIleSize()<br/>
 -리턴값: 현제 전송받고 있는 파일의 전체 사이즈(byte)<br/>
 <br/>
+
 ## [Client]
+
 <br/>
 void FilterOption()<br/>
 -전송파일중에서 특정 확장자를 필터링하는 옵션파일을 설정하는 메소드입니다. cin과 cout이 사용되었습니다.<br/>
